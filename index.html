@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff1f5">
+
+    <title>A Special Surprise for Sneha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="screen">
+
+        <!-- Countdown -->
+        <section class="countdown-section">
+            <p class="countdown-heading">The celebration begins in</p>
+
+            <div id="timer" class="timer">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+            </div>
+
+            <p id="birthday-status"></p>
+        </section>
+
+        <!-- Opening screen -->
+        <section id="intro" class="page active">
+
+            <div class="sparkles">✦ ✧ ✦</div>
+
+            <h1>Here's something special for you</h1>
+
+            <p class="subtitle">A little surprise is waiting...</p>
+
+            <p class="instruction">Tap the gift box to open it!</p>
+
+            <button id="gift-button" class="gift-button"
+                    aria-label="Open the birthday gift">
+
+                <div class="gift">
+                    <div class="gift-lid"></div>
+                    <div class="gift-box">
+                        <div class="gift-ribbon"></div>
+                    </div>
+                    <div class="gift-bow"></div>
+                </div>
+
+            </button>
+
+        </section>
+
+        <!-- Birthday cake screen -->
+        <section id="cake-page" class="page">
+
+            <h1>Happy Birthday, Sneha! ♡</h1>
+
+            <p class="subtitle">
+                Your special day deserves a special celebration.
+            </p>
+
+            <p id="cake-instruction" class="instruction">
+                Double-tap the cake to blow out the candles!
+            </p>
+
+            <div id="cake-area" class="cake-area"
+                 role="button" tabindex="0"
+                 aria-label="Double-tap to blow out the candles">
+
+                <div class="candles">
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                        <div class="wick"></div>
+                    </div>
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                        <div class="wick"></div>
+                    </div>
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                        <div class="wick"></div>
+                    </div>
+
+                </div>
+
+                <div class="cake">
+                    <div class="cake-layer layer-top"></div>
+                    <div class="cake-layer layer-middle"></div>
+                    <div class="cake-layer layer-bottom"></div>
+                    <div class="cake-plate"></div>
+                </div>
+
+                <div id="smoke-container"></div>
+
+            </div>
+
+            <p id="birthday-message" class="birthday-message">
+                May your day be filled with happiness, laughter and beautiful memories!
+            </p>
+
+            <div class="heart-decoration">♡ ♥ ♡</div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
