@@ -1,0 +1,755 @@
+
+/* =========================================
+   SNEHA BIRTHDAY WEBSITE
+   COMPLETE CSS
+========================================= */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff1f5;
+    color: #895267;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+}
+
+
+/* 2. MAIN SCREEN */
+
+#screen {
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
+    padding: 20px 14px 35px;
+    position: relative;
+
+    background:
+        radial-gradient(circle at top, #ffe0eb, transparent 55%),
+        linear-gradient(135deg, #fff1f5, #fff8fa);
+
+    text-align: center;
+}
+
+
+/* 3. COUNTDOWN TIMER */
+
+.countdown-section {
+    width: 100%;
+    padding: 12px 5px 18px;
+}
+
+.countdown-heading {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #956477;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #f5c4d5;
+    border-radius: 12px;
+
+    width: 68px;
+    padding: 10px 3px;
+
+    box-shadow: 0 4px 12px #d98ba622;
+}
+
+.time-box span {
+    display: block;
+    font-size: 25px;
+    font-weight: bold;
+    color: #c0527c;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    font-size: 11px;
+    color: #956477;
+}
+
+#birthday-status {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+
+/* 4. PAGE SETTINGS */
+
+.page {
+    display: none;
+    width: 100%;
+    padding: 25px 8px;
+    animation: pageEnter 0.8s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 5. HEADINGS */
+
+h1 {
+    font-size: clamp(25px, 6vw, 36px);
+    color: #bd527d;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 15px;
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+.instruction {
+    font-size: 14px;
+    margin: 18px 0;
+    color: #a34d72;
+    animation: gentlePulse 2s infinite;
+}
+
+@keyframes gentlePulse {
+    50% {
+        opacity: 0.55;
+    }
+}
+
+
+/* 6. SPARKLE ANIMATION */
+
+.sparkles {
+    font-size: 30px;
+    color: #e69ab5;
+    margin-bottom: 15px;
+    animation: sparkle 2s infinite alternate;
+}
+
+@keyframes sparkle {
+    from {
+        transform: scale(0.9);
+    }
+
+    to {
+        transform: scale(1.15);
+    }
+}
+
+
+/* 7. GIFT BUTTON */
+
+.gift-button {
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+
+    cursor: pointer;
+    padding: 20px;
+    margin-top: 15px;
+
+    -webkit-appearance: none;
+    appearance: none;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.gift-button:focus,
+.gift-button:active,
+.gift-button:focus-visible {
+    background: transparent !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.gift {
+    width: 145px;
+    height: 145px;
+    position: relative;
+
+    animation: giftFloat 2s ease-in-out infinite;
+}
+
+@keyframes giftFloat {
+    50% {
+        transform: translateY(-12px) rotate(2deg);
+    }
+}
+
+.gift-box {
+    position: absolute;
+    bottom: 0;
+    left: 7px;
+
+    width: 130px;
+    height: 100px;
+
+    background: linear-gradient(135deg, #f58caf, #e45c91);
+    border-radius: 5px 5px 12px 12px;
+
+    box-shadow: 0 12px 20px #b64c772c;
+}
+
+.gift-box::before {
+    content: "";
+    position: absolute;
+    left: 54px;
+    width: 22px;
+    height: 100%;
+    background: #ffe2a9;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 36px;
+    left: 0;
+
+    width: 145px;
+    height: 25px;
+
+    background: #d94e82;
+    border-radius: 5px;
+    z-index: 2;
+}
+
+.gift-lid::before {
+    content: "";
+    position: absolute;
+    left: 61px;
+    width: 22px;
+    height: 25px;
+    background: #ffe2a9;
+}
+
+.gift-bow {
+    position: absolute;
+    top: 5px;
+    left: 58px;
+
+    width: 30px;
+    height: 28px;
+
+    border: 7px solid #ffe2a9;
+    border-radius: 50% 50% 0 50%;
+
+    transform: rotate(35deg);
+    z-index: 3;
+}
+
+.gift-bow::after {
+    content: "";
+    position: absolute;
+
+    width: 30px;
+    height: 28px;
+
+    border: 7px solid #ffe2a9;
+    border-radius: 50% 50% 50% 0;
+
+    left: 13px;
+    top: -7px;
+
+    transform: rotate(-70deg);
+}
+
+
+/* =========================================
+   8. BLUE HIGHLIGHT PREVENTION
+========================================= */
+
+.cake-area,
+.cake-area *,
+.cake-plate,
+.cake,
+.cake-layer,
+.candles,
+.candle,
+.flame {
+    -webkit-tap-highlight-color: transparent !important;
+
+    -webkit-user-select: none !important;
+    user-select: none !important;
+
+    -webkit-touch-callout: none !important;
+}
+
+.cake-area {
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+
+    box-shadow: none !important;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    touch-action: manipulation;
+}
+
+.cake-area:focus,
+.cake-area:active,
+.cake-area:focus-visible {
+    background: transparent !important;
+
+    outline: none !important;
+    border: none !important;
+
+    box-shadow: none !important;
+}
+
+
+/* =========================================
+   9. 3D CAKE AREA
+========================================= */
+
+.cake-area {
+    position: relative;
+
+    width: 310px;
+    max-width: 100%;
+    height: 330px;
+
+    margin: 15px auto 5px;
+
+    cursor: pointer;
+
+    perspective: 900px;
+    transform-style: preserve-3d;
+}
+
+
+/* CAKE BODY */
+
+.cake {
+    position: absolute;
+
+    bottom: 32px;
+    left: 50%;
+
+    transform: translateX(-50%) rotateX(-5deg);
+
+    width: 270px;
+    height: 210px;
+
+    transform-style: preserve-3d;
+}
+
+
+/* COMMON CAKE LAYERS */
+
+.cake-layer {
+    position: absolute;
+
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-radius: 50% / 16%;
+
+    box-shadow:
+        inset 0 -9px 12px rgba(80, 30, 40, 0.17),
+        0 9px 12px rgba(100, 45, 65, 0.17);
+}
+
+
+/* TOP LAYER - PINK */
+
+.layer-top {
+    top: 0;
+
+    width: 150px;
+    height: 58px;
+
+    z-index: 3;
+
+    background: linear-gradient(
+        90deg,
+        #d978a0 0%,
+        #ffc5d9 35%,
+        #ffdfeb 55%,
+        #d978a0 100%
+    );
+
+    border-bottom: 10px solid #e997b7;
+}
+
+.layer-top::before {
+    content: "";
+
+    position: absolute;
+
+    top: -5px;
+    left: 0;
+
+    width: 100%;
+    height: 32px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        ellipse at 40% 30%,
+        #fff6fa,
+        #ffc4da 70%,
+        #e991b3
+    );
+
+    box-shadow: 0 3px 5px #a74a7133;
+}
+
+
+/* MIDDLE LAYER - LAVENDER */
+
+.layer-middle {
+    top: 48px;
+
+    width: 205px;
+    height: 75px;
+
+    z-index: 2;
+
+    background: linear-gradient(
+        90deg,
+        #8655bd 0%,
+        #c19bea 35%,
+        #e0c9ff 55%,
+        #8957bb 100%
+    );
+
+    border-bottom: 12px solid #a77bd4;
+}
+
+.layer-middle::before {
+    content: "";
+
+    position: absolute;
+
+    top: -5px;
+    left: 0;
+
+    width: 100%;
+    height: 35px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        ellipse at 40% 25%,
+        #f8eaff,
+        #d7b5fa 70%,
+        #a77bd4
+    );
+}
+
+
+/* BOTTOM LAYER - PEACH */
+
+.layer-bottom {
+    top: 111px;
+
+    width: 260px;
+    height: 83px;
+
+    z-index: 1;
+
+    background: linear-gradient(
+        90deg,
+        #c66d43 0%,
+        #f4a36f 35%,
+        #ffd0a0 55%,
+        #c66d43 100%
+    );
+
+    border-bottom: 14px solid #d98755;
+}
+
+.layer-bottom::before {
+    content: "";
+
+    position: absolute;
+
+    top: -5px;
+    left: 0;
+
+    width: 100%;
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        ellipse at 40% 25%,
+        #fff0d5,
+        #ffd4a8 70%,
+        #e7a06d
+    );
+}
+
+
+/* 3D CAKE PLATE */
+
+.cake-plate {
+    position: absolute;
+
+    top: 190px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 278px;
+    height: 25px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        180deg,
+        #fff2f8,
+        #e9a8c6 55%,
+        #bb7194
+    );
+
+    box-shadow:
+        0 9px 10px #82425a35,
+        inset 0 3px 5px white;
+}
+
+
+/* =========================================
+   10. CANDLES
+========================================= */
+
+.candles {
+    position: absolute;
+
+    z-index: 5;
+
+    bottom: 220px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 27px;
+}
+
+.candle {
+    position: relative;
+
+    width: 11px;
+    height: 44px;
+
+    border-radius: 3px;
+
+    background: repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        #ffffff 5px,
+        #e88bad 5px,
+        #e88bad 9px
+    );
+
+    box-shadow:
+        2px 3px 4px #71435440,
+        inset -2px 0 3px #b64c7733;
+}
+
+
+/* FLAMES */
+
+.flame {
+    position: absolute;
+
+    width: 14px;
+    height: 21px;
+
+    top: -24px;
+    left: -1px;
+
+    background: radial-gradient(
+        circle at 50% 70%,
+        #fff9a6 0%,
+        #ffb52e 50%,
+        #ff7045 100%
+    );
+
+    border-radius: 50%;
+
+    transform: rotate(45deg);
+
+    animation: flicker 0.5s infinite alternate;
+
+    box-shadow: 0 0 14px #ffad3d;
+}
+
+.wick {
+    position: absolute;
+
+    width: 2px;
+    height: 5px;
+
+    background: #754b44;
+
+    top: -3px;
+    left: 4px;
+}
+
+@keyframes flicker {
+    from {
+        transform: rotate(40deg) scale(0.9);
+    }
+
+    to {
+        transform: rotate(50deg) scale(1.1);
+    }
+}
+
+
+/* =========================================
+   11. BLOWN CANDLES
+========================================= */
+
+.cake-area.blown .flame {
+    display: none;
+}
+
+
+/* SMOKE EFFECT */
+
+.smoke {
+    position: absolute;
+
+    width: 10px;
+    height: 17px;
+
+    background: #b9aab3;
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    animation: smokeRise 1.5s ease-out forwards;
+}
+
+@keyframes smokeRise {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.5);
+    }
+
+    30% {
+        opacity: 0.7;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-65px) scale(2);
+    }
+}
+
+
+/* =========================================
+   12. BIRTHDAY MESSAGE
+========================================= */
+
+.birthday-message {
+    max-width: 330px;
+
+    margin: 15px auto;
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    opacity: 0;
+
+    transform: translateY(10px);
+
+    transition: 1s ease;
+}
+
+.birthday-message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.heart-decoration {
+    color: #df76a0;
+
+    font-size: 26px;
+
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   13. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .time-box {
+        width: 61px;
+    }
+
+    .time-box span {
+        font-size: 22px;
+    }
+
+    .cake-area {
+        transform: scale(0.92);
+        transform-origin: top center;
+
+        margin-bottom: -20px;
+    }
+
+}
+
+
+/* =========================================
+   14. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+
+}
