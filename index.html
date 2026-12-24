@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Sneha!</title>
+
+<link rel="stylesheet" href="./style.css?v=2">
+</head>
+
+<body>
+
+    <!-- PARTICLE CONTAINER -->
+    <div id="particles"></div>
+
+
+    <!-- =================================
+         SCENE 1: COUNTDOWN
+    ================================== -->
+
+    <section id="countdownScene" class="scene active">
+
+        <div class="ribbon ribbon-one">🎀</div>
+        <div class="ribbon ribbon-two">🎀</div>
+
+        <div class="countdown-content">
+
+            <p class="small-label">
+                A SPECIAL DAY FOR A SPECIAL PERSON
+            </p>
+
+            <div class="sparkle">✧ ✨ ✧</div>
+
+            <h1 class="main-heading">
+                Hold Your Excitement!
+            </h1>
+
+            <div class="gold-line"></div>
+
+            <h2>
+                There's a Surprise for You 💗
+            </h2>
+
+            <p class="subtitle">
+                Something magical is coming your way...
+            </p>
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>DAYS</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>HOURS</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>MINUTES</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>SECONDS</small>
+                </div>
+
+            </div>
+
+            <p class="bottom-note">
+                ✨ Every second brings us closer to
+                something special ✨
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 2: 3-2-1 COUNTDOWN
+    ================================== -->
+
+    <section id="launchScene" class="scene">
+
+        <div class="launch-glow"></div>
+
+        <p class="launch-caption">
+            GET READY FOR SOMETHING MAGICAL
+        </p>
+
+        <div id="launchNumber" class="number-pop">
+            3
+        </div>
+
+        <p class="launch-text">
+            Your special moment is here!
+        </p>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 3: HAPPY BIRTHDAY
+    ================================== -->
+
+    <section id="birthdayScene" class="scene">
+
+        <div class="birthday-decor decor-left">
+            🌸
+        </div>
+
+        <div class="birthday-decor decor-right">
+            🌷
+        </div>
+
+        <div class="birthday-content">
+
+            <p class="birthday-tag">
+                A SPECIAL DAY FOR A SPECIAL PERSON
+            </p>
+
+            <div class="sparkle">
+                ✧ ✨ ✧
+            </div>
+
+            <h1 class="birthday-title">
+                Happy Birthday
+            </h1>
+
+            <h2 class="sneha-name">
+                Sneha 💗
+            </h2>
+
+            <p class="birthday-subtitle">
+                Today, the world shines a little
+                brighter because of you!
+            </p>
+
+            <div class="birthday-stars">
+                ✦ ♡ ✦ ♡ ✦
+            </div>
+
+            <p class="continue-note">
+                A little more magic is waiting...
+            </p>
+
+            <!-- CONTINUE BUTTON -->
+            <button
+                id="continueButton"
+                class="continue-button"
+                type="button">
+
+                Tap here to continue ✨
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 4: BIRTHDAY CAKE
+    ================================== -->
+
+    <section id="cakeScene" class="scene">
+
+        <div class="cake-heading">
+
+            <p class="cake-eyebrow">
+                YOUR SPECIAL MOMENT
+            </p>
+
+            <h1>
+                Make a Wish, Sneha! 💗
+            </h1>
+
+            <p>
+                A little cake, a lot of happiness!
+            </p>
+
+        </div>
+
+
+        <!-- CAKE DOUBLE-TAP AREA -->
+
+        <div id="cakeTap" class="cake-stage">
+
+            <div id="smokeContainer"></div>
+
+            <div class="cake-shadow"></div>
+
+            <div class="cake">
+
+                <!-- FOUR CAKE LAYERS -->
+
+                <div class="cake-layer layer-one">
+                    <div class="icing"></div>
+                    <div class="cake-decoration">
+                        ✦ ✧ ✦
+                    </div>
+                </div>
+
+                <div class="cake-layer layer-two">
+                    <div class="icing"></div>
+                    <div class="cake-decoration">
+                        ✧ ✦ ✧
+                    </div>
+                </div>
+
+                <div class="cake-layer layer-three">
+                    <div class="icing"></div>
+                    <div class="cake-decoration">
+                        ✦ ✧ ✦
+                    </div>
+                </div>
+
+                <div class="cake-layer layer-four">
+                    <div class="icing"></div>
+                    <div class="cake-decoration">
+                        ✧ ✦
+                    </div>
+                </div>
+
+
+                <!-- CANDLES -->
+
+                <div class="candles">
+
+                    <div class="candle candle-one">
+                        <div class="wick"></div>
+                        <div class="flame"></div>
+                    </div>
+
+                    <div class="candle candle-two">
+                        <div class="wick"></div>
+                        <div class="flame"></div>
+                    </div>
+
+                    <div class="candle candle-three">
+                        <div class="wick"></div>
+                        <div class="flame"></div>
+                    </div>
+
+                    <div class="candle candle-four">
+                        <div class="wick"></div>
+                        <div class="flame"></div>
+                    </div>
+
+                </div>
+
+                <div class="cake-board"></div>
+
+            </div>
+
+        </div>
+
+
+        <p id="cakeInstruction" class="cake-instruction">
+            Double-tap here to blow the candles 🕯️
+        </p>
+
+        <p id="blownMessage" class="blown-message">
+            Your wish is on its way! ✨
+        </p>
+
+        <p class="cake-footer">
+            May all your dreams come true!
+        </p>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 5: FINAL BIRTHDAY WISHES
+    ================================== -->
+
+    <section id="wishesScene" class="scene">
+
+        <div class="wish-card">
+
+            <div class="wish-decoration">
+                ✧ ♡ ✧
+            </div>
+
+            <p class="wish-label">
+                WITH LOTS OF WISHES
+            </p>
+
+            <h1>
+                Happy Birthday Sneha!
+            </h1>
+
+            <div class="wish-divider">
+                ♡ ━━━━━ ✧ ━━━━━ ♡
+            </div>
+
+            <p class="wish-message">
+                May your life always be filled with
+                happiness, beautiful memories,
+                endless laughter and countless
+                reasons to smile.
+            </p>
+
+            <p class="wish-message">
+                May every dream of yours find its
+                way to reality, and may every new
+                day bring something beautiful.
+            </p>
+
+            <p class="wish-highlight">
+                Never stop smiling,
+                never stop shining!
+            </p>
+
+            <div class="bottom-decoration">
+                💗 🌸 🎀 🌸 💗
+            </div>
+
+            <p class="final-greeting">
+                Stay Happy Always!
+            </p>
+
+            <p class="signature">
+                With warm wishes ✨
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+<script src="./script.js?v=2"></script>
+
+</body>
+</html>
